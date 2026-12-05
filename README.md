@@ -45,6 +45,7 @@ I developed PANAMA, a network-aware multi-agent reinforcement learning framework
 ## Research
 
 - **Semantic Edge-Cloud Communication for Real-Time Urban Traffic Digital Twins** — Nokia Bell Labs · IEEE GLOBECOM 2026, accepted.
+- **[Joint SAGIN Resource Allocation and Multi-Agent Path Finding for Digital-Twin-Supported Remote Robotic Applications](https://arxiv.org/abs/2612.01788)** · Irem Bor-Yaliniz, Arman Dogru, and Georges Kaddoum · arXiv preprint, 2026.
 - **PANAMA: A Network-Aware MARL Framework for Multi-Agent Path Finding in Digital Twin Ecosystems** — Huawei Canada · IEEE GLOBECOM 2025, first author.
 - **Methods and Apparatus For Detecting and Mitigating Hallucinations in Autonomous Multi-Agent Systems** — Huawei Canada · U.S. patent pending.
 
